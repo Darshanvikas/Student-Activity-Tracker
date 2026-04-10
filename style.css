@@ -1,0 +1,128 @@
+:root{
+  --bg:linear-gradient(135deg,#0f172a,#1e293b);
+  --glass:rgba(255,255,255,0.12);
+  --text:white;
+}
+
+.light{
+  --bg:linear-gradient(135deg,#f1f5f9,#e2e8f0);
+  --glass:rgba(255,255,255,0.7);
+  --text:#0f172a;
+}
+
+body{
+  font-family:Poppins;
+  background:var(--bg);
+  color:var(--text);
+  text-align:center;
+  margin:0;
+}
+
+.lang{
+  position:fixed;
+  top:15px;
+  left:15px;
+  width:60px;
+  padding:6px;
+  font-size:13px;
+  border-radius:10px;
+}
+
+.theme{
+  position:fixed;
+  top:15px;
+  right:15px;
+  font-size:22px;
+  cursor:pointer;
+}
+
+h1{margin-top:60px}
+
+.glass{
+  background:var(--glass);
+  backdrop-filter:blur(18px);
+  border-radius:18px;
+  padding:18px;
+  margin:15px auto;
+  width:340px;
+}
+
+.inputRow{
+  display:flex;
+  gap:10px;
+  justify-content:center;
+}
+
+#taskInput{
+  width:55%;
+  padding:10px;
+  border-radius:10px;
+  border:none;
+}
+
+#addBtn{
+  padding:10px 14px;
+  border-radius:10px;
+  background:#10b981;
+  color:white;
+}
+
+.row{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  margin-top:10px;
+}
+
+.row select{
+  width:45%;
+  padding:10px;
+  border-radius:10px;
+  border:none;
+}
+
+.circle{
+  width:120px;height:120px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  margin:20px auto;font-weight:bold;
+  background:conic-gradient(#10b981 0%, #1e293b 0%);
+}
+
+.light .circle{color:white}
+
+.task{
+  display:flex;
+  justify-content:space-between;
+  margin-top:10px;
+  padding:10px;
+  border-radius:12px;
+  background:rgba(255,255,255,0.05);
+}
+
+.high{border-left:5px solid red}
+.medium{border-left:5px solid orange}
+.low{border-left:5px solid green}
+
+button{
+  border:none;
+  border-radius:8px;
+  padding:6px 10px;
+  margin-left:5px;
+  color:white;
+}
+
+.btn-green{background:#10b981;}
+.btn-red{background:#ef4444;}
+.btn-blue{background:#3b82f6;}
+
+#popup{
+  position:fixed;
+  bottom:20px;
+  left:50%;
+  transform:translateX(-50%);
+  background:#10b981;
+  padding:10px;
+  border-radius:10px;
+  display:none;
+  z-index:9999;
+}

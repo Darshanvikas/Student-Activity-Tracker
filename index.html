@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Activity Tracker</title>
+
+<meta charset="UTF-8">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<select id="langSelect" class="lang">
+<option value="en">EN</option>
+<option value="ta">TA</option>
+<option value="hi">HI</option>
+</select>
+
+<div class="theme" id="themeBtn">🌙</div>
+
+<h1>📊 Student Activity Tracker</h1>
+<div id="welcome">Welcome Buddy 👋</div>
+
+<div class="circle" id="circle">0%</div>
+
+<div class="glass">
+  <div class="inputRow">
+    <input id="taskInput" placeholder="Enter task...">
+    <button id="addBtn">Add</button>
+  </div>
+
+  <div class="row">
+    <select id="priority">
+      <option value="low">Low</option>
+      <option value="medium">Medium</option>
+      <option value="high">High</option>
+    </select>
+
+    <select id="category">
+      <option value="study">Study</option>
+      <option value="fitness">Fitness</option>
+      <option value="personal">Personal</option>
+    </select>
+  </div>
+</div>
+
+<input id="search" class="glass" placeholder="Search...">
+
+<div id="popup">Task Completed ✅</div>
+
+<div class="glass">
+<h3 id="activeTitle">Active Tasks</h3>
+<div id="activeList"></div>
+</div>
+
+<div class="glass">
+<h3 id="completedTitle">Completed Tasks</h3>
+<div id="completedList"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
